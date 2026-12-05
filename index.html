@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#183c32" />
+  <meta name="description" content="The Quiet Valley — a little place to breathe, reflect and take one small step at a time." />
+  <title>The Quiet Valley — A Little Place to Breathe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="The Quiet Valley home">
+      <span class="brand-mark">✦</span><span>the quiet valley</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#companion" class="nav-link">A little company</a>
+      <a href="#play" class="nav-link">Play</a>
+      <a href="#garden" class="nav-link">Garden</a>
+      <a href="#journal" class="nav-link">Journal</a>
+      <a href="#letters" class="nav-link">Letters</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">A SMALL CORNER OF THE WORLD, JUST FOR YOU</p>
+        <h1>You can take<br><em>your time.</em></h1>
+        <p class="hero-intro">Welcome to your little place to breathe. You don't have to figure everything out today. Let the world be quiet for a moment, and let yourself simply be here.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#companion">Stay a little <span>↗</span></a>
+          <button class="text-button" id="surpriseBtn">A tiny surprise ✧</button>
+        </div>
+        <div class="quote-line"><span>“</span><p>Even the mountains take their time reaching the sky.</p></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of a peaceful valley">
+        <div class="sun"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="hill hill-back"></div><div class="hill hill-front"></div>
+        <div class="lake"></div><div class="tree tree-one">♣</div><div class="tree tree-two">♣</div>
+        <div class="hero-art-note">breathe in · breathe out</div>
+      </div>
+      <div class="scroll-note">SCROLL SLOWLY <span>↓</span></div>
+    </section>
+
+    <section class="section mood-section" id="mood">
+      <div class="section-heading centered">
+        <p class="eyebrow">A LITTLE CHECK-IN</p><h2>How is your heart<br><em>feeling today?</em></h2>
+        <p>No need to explain. Just choose what feels closest.</p>
+      </div>
+      <div class="mood-grid">
+        <button class="mood-card" data-mood="Peaceful"><span>☀️</span><b>Peaceful</b><small>Calm enough</small></button>
+        <button class="mood-card" data-mood="Okay-ish"><span>🌿</span><b>Okay-ish</b><small>Taking it as it comes</small></button>
+        <button class="mood-card" data-mood="Heavy"><span>☁️</span><b>A little heavy</b><small>Things feel like a lot</small></button>
+        <button class="mood-card" data-mood="Unsure"><span>🌧️</span><b>Not sure</b><small>Hard to put into words</small></button>
+      </div>
+      <p class="saved-note" id="moodMessage" aria-live="polite"></p>
+    </section>
+
+    <section class="section companion-section" id="companion">
+      <div class="section-heading">
+        <p class="eyebrow">WHEN YOU NEED A LITTLE COMPANY</p><h2>You don't have to<br><em>carry every thought alone.</em></h2>
+        <p>A quiet space to untangle a thought, find a small next step, or just read something kind.</p>
+      </div>
+      <div class="companion-card">
+        <div class="companion-side">
+          <div class="little-sun">☼</div><p class="eyebrow">A NOTE FROM THE VALLEY</p>
+          <h3>There is no perfect way to feel.</h3>
+          <p>You can arrive exactly as you are. No pressure to be positive, productive or okay.</p>
+          <div class="leaf-decoration">❧</div>
+        </div>
+        <div class="companion-chat">
+          <div class="chat-top"><span class="online-dot"></span><b>Valley companion</b><small>gentle prompts · no judgement</small></div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="bubble assistant">Hey. I'm glad you stopped by. What's taking up the most space in your mind right now?</div>
+          </div>
+          <div class="quick-prompts">
+            <button data-prompt="I feel overwhelmed.">I'm overwhelmed</button>
+            <button data-prompt="I don't know what I feel.">I feel unsure</button>
+            <button data-prompt="I need a small next step.">Help me start small</button>
+          </div>
+          <form id="chatForm" class="chat-form"><input id="chatInput" maxlength="400" placeholder="Write a little, if you'd like..." autocomplete="off" /><button aria-label="Send message">➤</button></form>
+          <p class="tiny-disclaimer">This is a gentle, pre-written companion—not a real AI or a therapist. Your messages stay in this browser session and are not sent to a person.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section play-section" id="play">
+      <div class="section-heading centered">
+        <p class="eyebrow">A SOFTER KIND OF DISTRACTION</p><h2>Little things to <em>play with.</em></h2>
+        <p>No scores to chase. No pressure to finish. Just a few minutes of something different.</p>
+      </div>
+      <div class="game-grid">
+        <article class="game-card game-breath"><div class="game-icon">🍃</div><p class="eyebrow">01 · SLOW DOWN</p><h3>Floating leaf</h3><p>Follow a gentle breathing rhythm. Let your shoulders rest.</p><button class="button button-outline" data-game="breath">Begin breathing</button></article>
+        <article class="game-card game-firefly"><div class="game-icon">✨</div><p class="eyebrow">02 · NOTICE THE LITTLE THINGS</p><h3>Catch the fireflies</h3><p>Tap the glowing lights as they appear. A tiny moment of play.</p><button class="button button-outline" data-game="fireflies">Find fireflies</button></article>
+        <article class="game-card game-memory"><div class="game-icon">🌼</div><p class="eyebrow">03 · A SMALL PUZZLE</p><h3>Garden pairs</h3><p>Find the matching pairs hidden among the garden symbols.</p><button class="button button-outline" data-game="memory">Play a little</button></article>
+        <article class="game-card game-gratitude"><div class="game-icon">🫙</div><p class="eyebrow">04 · KEEP A GOOD THING</p><h3>One good thing jar</h3><p>Save one small thing that made today a little lighter.</p><button class="button button-outline" data-game="jar">Open the jar</button></article>
+        <article class="game-card game-word"><div class="game-icon">🌱</div><p class="eyebrow">05 · WORD GARDEN</p><h3>Choose a word</h3><p>Pick a word you'd like to carry with you for the next little while.</p><button class="button button-outline" data-game="word">Visit the garden</button></article>
+        <article class="game-card game-wonder"><div class="game-icon">🔎</div><p class="eyebrow">06 · A TINY RESET</p><h3>Notice five things</h3><p>Look around and gently notice what's here, right now.</p><button class="button button-outline" data-game="notice">Start noticing</button></article>
+      </div>
+      <div class="game-panel" id="gamePanel" hidden>
+        <button class="close-panel" id="closeGame" aria-label="Close activity">×</button>
+        <div id="gameContent"></div>
+      </div>
+    </section>
+
+    <section class="section garden-section" id="garden">
+      <div class="garden-copy">
+        <p class="eyebrow">LITTLE STEPS GARDEN</p><h2>Small steps<br><em>still help you grow.</em></h2>
+        <p>This garden grows with the little things you choose to do. A glass of water, opening a window, stepping outside, asking for help. Nothing is too small to count.</p>
+        <form id="stepForm" class="step-form"><input id="stepInput" maxlength="90" placeholder="One small thing I can do..." required /><button class="button button-dark">Plant this step</button></form>
+        <p class="tiny-disclaimer">Your steps are saved only in this browser on this device.</p>
+      </div>
+      <div class="garden-visual">
+        <div class="garden-sky">☁️ <span>☁️</span></div><div class="garden-sun">☼</div>
+        <div class="garden-ground"></div><div class="plant-row" id="plantRow"><span>🌱</span><span>🌿</span><span>🌼</span></div>
+        <div class="garden-count"><strong id="stepCount">0</strong><small>little steps planted</small></div>
+      </div>
+      <div class="steps-list-wrap"><h3>Your little steps</h3><ul id="stepsList" class="steps-list"><li class="empty-state">Your first little step can go here.</li></ul></div>
+    </section>
+
+    <section class="section journal-section" id="journal">
+      <div class="journal-heading"><p class="eyebrow">A PRIVATE LITTLE PAGE</p><h2>Let the thoughts<br><em>land somewhere.</em></h2><p>You don't need beautiful words. A sentence, a messy thought, or a blank page is all okay.</p></div>
+      <div class="journal-card">
+        <div class="journal-top"><span>✧ TODAY'S PAGE</span><span id="todayDate"></span></div>
+        <label for="journalText">Whatever is on your mind...</label>
+        <textarea id="journalText" rows="7" maxlength="3000" placeholder="Start anywhere. You can write about your day, something that's bothering you, or something you don't want to forget."></textarea>
+        <div class="journal-actions"><span id="journalStatus">Saved on this device only.</span><button class="button button-dark" id="saveJournal">Save this page</button></div>
+        <div class="journal-history"><h3>Earlier pages</h3><div id="journalEntries" class="entry-list">Your saved pages will appear here.</div></div>
+      </div>
+    </section>
+
+    <section class="section letters-section" id="letters">
+      <div class="section-heading centered"><p class="eyebrow">A FEW WORDS FOR ANOTHER DAY</p><h2>Letters from <em>you to you.</em></h2><p>Leave a kind reminder for a day when you might need it.</p></div>
+      <div class="letter-layout">
+        <div class="letter-art"><div class="envelope">✉</div><p>Open when you need a reminder.</p></div>
+        <form id="letterForm" class="letter-form"><label for="letterTitle">This letter is for...</label><input id="letterTitle" maxlength="70" placeholder="A day when I feel stuck" required /><label for="letterText">A few words to remember</label><textarea id="letterText" rows="5" maxlength="1500" placeholder="What would you want your future self to hear?"></textarea><button class="button button-dark">Keep this letter</button></form>
+      </div>
+      <div id="lettersList" class="letters-list"></div>
+    </section>
+
+    <section class="closing-section">
+      <div class="closing-stars">✦　·　✧　　·　✦</div><p class="eyebrow">BEFORE YOU GO</p><h2>You are allowed to<br><em>begin again, gently.</em></h2><p>Rest is not falling behind. A slow day is still a day. And you don't have to do it all at once.</p><a href="#home" class="button button-light">Back to the valley ↑</a>
+    </section>
+  </main>
+
+  <footer><span>✦ the quiet valley</span><span>Made as a gentle place to pause.</span><a href="#privacy">Privacy & care</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="privacyDialog" class="privacy-dialog">
+    <button class="close-panel" id="closePrivacy" aria-label="Close">×</button>
+    <p class="eyebrow">A NOTE ABOUT PRIVACY & CARE</p><h2>A little clarity.</h2>
+    <p>This is a personal, static website. Journal entries, letters and garden steps are stored in your browser's local storage on this device. They are not uploaded to a server by this website. Anyone with access to this browser profile may be able to see them. Clearing browser data may erase them.</p>
+    <p>The companion uses pre-written responses. It is not AI, counselling, medical care or an emergency service. It cannot monitor anyone's safety. If things feel too heavy or unsafe, please reach out to a trusted person nearby or a qualified professional. If there is immediate danger, contact local emergency services.</p>
+    <button class="button button-dark" id="privacyOkay">I understand</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
